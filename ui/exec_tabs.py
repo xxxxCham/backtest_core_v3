@@ -203,7 +203,6 @@ def _ensure_builder_autonomous_defaults() -> None:
     _set_builder_default_if_pristine("builder_autonomous", BUILDER_AUTONOMOUS_DEFAULT)
     _set_builder_default_if_pristine("builder_autonomous_toggle", BUILDER_AUTONOMOUS_DEFAULT)
     _set_builder_default_if_pristine("builder_auto_pause", BUILDER_AUTO_PAUSE_DEFAULT)
-    _set_builder_default_if_pristine("builder_auto_pause_slider", BUILDER_AUTO_PAUSE_DEFAULT)
     _set_builder_default_if_pristine("builder_auto_market_pick", BUILDER_AUTO_MARKET_PICK_DEFAULT)
     _set_builder_default_if_pristine("builder_auto_market_pick_toggle", BUILDER_AUTO_MARKET_PICK_DEFAULT)
     _set_builder_default_if_pristine("builder_universe_mode", BUILDER_UNIVERSE_MODE_DEFAULT)
